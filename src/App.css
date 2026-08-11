@@ -1,38 +1,39 @@
+/* App.css — Global luxury overrides */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lora:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap');
+
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  background: #F5F0E6;
 }
 
-.App-link {
-  color: #61dafb;
+/* Luxury fade-in animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.luxury-fade-in { animation: fadeInUp 0.35s ease both; }
+
+/* Luxury card hover */
+.luxury-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.luxury-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 32px rgba(27,42,74,0.14) !important;
+}
+
+/* Teal gradient utility */
+.teal-gradient {
+  background: linear-gradient(135deg, #2A7D7D 0%, #1B5E5E 100%);
+}
+
+/* Navy gradient utility */
+.navy-gradient {
+  background: linear-gradient(135deg, #1B2A4A 0%, #0f1d35 100%);
 }
